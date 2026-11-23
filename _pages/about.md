@@ -66,7 +66,7 @@ If you would like a copy of the articles, please email me directly. I would be h
 - Ahmed, N. U. & S. Wang. [Optimal control of dynamic systems driven by vector measures: Theory and applications](https://link.springer.com/book/10.1007/978-3-030-82139-5). *Springer*, 2021 (320 pages). 
 
 **Book Chapters**
-- Shang, M., B. Rosenblad, S. Wang, & R. Stern. [Ramp metering control for mixed-autonomy traffic](https://link.springer.com/book/9783032246288). *Traffic and Autonomy*, SEMA SIMAI Springer Series (SEMA SIMAI, volume 44).
+- Shang, M., B. Rosenblad, S. Wang, & R. Stern. [Ramp metering control for mixed-autonomy traffic](https://link.springer.com/chapter/10.1007/978-3-032-24629-5_7). *[Traffic and Autonomy](https://link.springer.com/book/10.1007/978-3-032-24629-5)*, [SEMA SIMAI Springer Series (SEMA SIMAI, volume 44)](https://link.springer.com/series/10532).
 
 **Journal Articles**
 - Liu, Y., S. Halder, S. Wang, & T. Li. Learn2Drive: [A neural network-based framework for socially compliant automated vehicle control](https://ieeexplore.ieee.org/document/11694262). *IEEE Transactions on Intelligent Transportation Systems*.
