@@ -38,12 +38,14 @@ I earned my Ph.D. in civil engineering from the University of Minnesota, where I
 # 👥 Team
 **Current Members**
 - Ph.D. Students: Xinyuan Li, Md. Fahim Montasir Zisan
-- M.S. Students: Logan Pittman
+- M.S. Students: 
 - Undergraduate Students: Albert Agah
 
 **Alumni**
 <!-- - Ph.D. Students: -->
-- M.S. Students: Jose Carlos Acedo Aguilar (UTEP Outstanding Thesis Nominee)
+- M.S. Students:
+  Logan Pittman ($\longrightarrow$ KDOT)
+  Jose Carlos Acedo Aguilar (UTEP Outstanding Thesis Nominee)
 - Undergraduate Students: Haveeair Caballero, Fernando Sepulveda
 
 
