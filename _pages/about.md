@@ -27,6 +27,7 @@ I earned my Ph.D. in civil engineering from the University of Minnesota, where I
 
 
 # 🔥 News
+- November 2026: Logan Pittman successfully defended his M.S. thesis, *Assessing perceived safety and usefulness of autonomous vehicles in the rural Midwest*.
 - September 2026: Albert Agah won a [School of Engineering (SOE) Undergraduate Research Fellowship (UGRF)](https://engr.ku.edu/undergraduate-research-fellows) to support his research and develop his skills as a future engineer.
 - August 2026: Xinyuan and Zisan were awarded Tier 1 scholarships by the KU School of Engineering (SoE).
 - May 2026: Albert Agah won an [Undergraduate Research Award (UGRA)](https://curf.ku.edu/undergraduate-research-awards) to pursue original research.
