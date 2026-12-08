@@ -27,6 +27,7 @@ I earned my Ph.D. in civil engineering from the University of Minnesota, where I
 
 
 # 🔥 News
+- December 2026: Jose Carlos Acedo Aguilar successfully defended his Ph.D. dissertation, *Enabling next-generation traffic flow through vehicle automation, electrification, and optimal policy design*.
 - November 2026: Logan Pittman successfully defended his M.S. thesis, *Assessing perceived safety and usefulness of autonomous vehicles in the rural Midwest*.
 - September 2026: Albert Agah won a [School of Engineering (SOE) Undergraduate Research Fellowship (UGRF)](https://engr.ku.edu/undergraduate-research-fellows) to support his research and develop his skills as a future engineer.
 - August 2026: Xinyuan and Zisan were awarded Tier 1 scholarships by the KU School of Engineering (SoE).
