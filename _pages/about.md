@@ -44,7 +44,7 @@ I earned my Ph.D. in civil engineering from the University of Minnesota, where I
 
 **Alumni**
 - Ph.D. Students:<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Jose Carlos Acedo Aguilar (UTEP)
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Jose Carlos Acedo Aguilar
 - M.S. Students:<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Logan Pittman<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Jose Carlos Acedo Aguilar (UTEP Outstanding Thesis Nominee)
