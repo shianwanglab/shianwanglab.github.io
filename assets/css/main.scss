@@ -107,3 +107,12 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+.page__content a {
+    text-decoration: none;
+}
+
+.page__content a:hover,
+.page__content a:focus {
+    text-decoration: underline;
+}
