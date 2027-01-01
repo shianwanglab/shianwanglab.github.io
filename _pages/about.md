@@ -40,7 +40,7 @@ I earned my Ph.D. in civil engineering from the University of Minnesota, where I
 
 # 👥 Team
 **Current Members**
-- Ph.D. Students: Xinyuan Li, Md. Fahim Montasir Zisan
+- Ph.D. Students: Xinyuan Li, <a href="https://fmzisan.github.io/" target="_blank">Md. Fahim Montasir Zisan</a>
 - M.S. Students: 
 - Undergraduate Students: Albert Agah
 
